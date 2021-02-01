@@ -72,7 +72,7 @@ _Game Rule_
 
 Discussed Conner’s rules for the game, and all agreed that they look good. 
 
-Determined to use MongoDB
+Decided MongoDB as SEO-ker's database
 
 Core features:
 
