@@ -148,6 +148,7 @@ b = Priority
 8. As a player, I want the game to end so I have time to do the dishes.
 > a. The game ends when the game finishes <br>
 > b. Medium
+
 **Feature 4**
 1. As a player, I want the search statistics to be accurate and relevant, so I can make informed guesses on the value of my cards.
 > a. Searching the result on Google API should give about the same result <br>
