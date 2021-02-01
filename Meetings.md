@@ -72,6 +72,8 @@ _Game Rule_
 
 Discussed Conner’s rules for the game, and all agreed that they look good. 
 
+Determined to use MongoDB
+
 Core features:
 
 Discussed features, decided on
