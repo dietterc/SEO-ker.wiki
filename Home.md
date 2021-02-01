@@ -8,6 +8,6 @@
 | Conner Kulbaski | ckulbaski
 | John Manning | manningj
 ## Description
-The goal of this project is to make a Search Engine Optimizing game with elements of poker that brings people together to play against each other on the web.
+The goal of this project is to make a poker inspired party game, where players guess the google search frequency of certain words. 
 
 
