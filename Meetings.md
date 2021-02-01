@@ -73,6 +73,7 @@ _Game Rule_
 Discussed Conner’s rules for the game, and all agreed that they look good. 
 
 Core features:
+
 Discussed features, decided on
 1. User Profiles
 2. Host and join private multiplayer lobbies via 6 digit code / invite link
