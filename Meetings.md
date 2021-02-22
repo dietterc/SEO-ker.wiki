@@ -200,3 +200,52 @@ Assigned Gin to ask questions in Tanbir Ahmed's session about what we need to su
 - Due date meeting on Wednesday? Or Friday? Sent an email but never got a reply.
 - Clarify the point deduction for members not having commits, (for first sprint)
 
+## 02/05
+Wrote project proposal as a group
+
+
+## 02/08
+Met to create presentation slides and speech
+
+## 02/12
+### Agenda:
+
+- Create group presentation scorecard
+- Finalize proposal doc, hand in
+- Discussing sprint 2 approach
+
+
+Presentation Scorecard 
+- Completed, sent email to see if we need a signature
+
+Finalize Proposal Doc
+- Small formatting changes were made
+
+Discussing Sprint 2 approach
+- Colton has a sample website built using our tech stack
+- Conner will create issue for first commit
+- Conner has a list of DSO items
+- Next meeting - 
+>- Sprint 2 
+>- Architecture
+>- Initial Commit
+>- Separate tasks
+
+## 02/16
+### Agenda:
+- Sprint 2 
+- Architecture
+- Initial Commit
+- Separate tasks
+
+- Assigned Gin to UI design related User Stories
+- Assigned Conner to Network/Game loop
+- Assigned Colton to Network/Game loop
+- Assigned John to make documentations on user story breakdowns and architecture
+
+Initial Commits:
+- Colton created a branch called sample-site
+
+Next Meeting is on 02/18
+- Plans on peer coding
+- Break down assigned user stories
