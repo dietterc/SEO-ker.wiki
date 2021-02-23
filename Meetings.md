@@ -251,4 +251,7 @@ Next Meeting is on 02/18
 - Break down assigned user stories
 
 ## 02/18
-Worked on some initializations of the server with socket io and some UI
+Worked on server initialization with socket.io, and some UI elements were added such as separation of login screen and join/host lobby screen
+
+## 02/22
+Dev tasks were created for each user story, worked on the architecture diagram, and we each shared our work on our branches. 
