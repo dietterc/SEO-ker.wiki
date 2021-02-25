@@ -253,13 +253,23 @@ Next Meeting is on 02/18
 ## 02/18
 - Pair programmed the initial code base, as we tried to understand the technology. 
 
-- Ended up with some initializations of the server with socket.io and some UI
+- Ended up with some initialization of the server with socket.io and some UI
 - Gin created HTML pages for our homepage, focusing on completing feature 1.
 - Conner and Colton worked on server side socket connections, Focusing on completing feature 2.
 - John created a stub database that was ultimately scrapped due to poor understanding of how our tech stack will work, and decisions to focus on just the first features instead of the first  3 features.
 
+
+## 02/20
+* Dev tasks were created for each user story
+* Worked on the Architecture diagram
+* We each shared our work on our branches. 
+
 ## 02/22
-Dev tasks were created for each user story, worked on the architecture diagram, and we each shared our work on our branches. 
+* Work meeting
+* Collaborated on Class diagram 
+* Pair programmed and worked solo on codebase. 
+* Focus on socket.io implementation and lobby connections
+
 
 ## 02/24 SPRINT 2 FINAL CHECKLIST
 ### TODO -
@@ -270,3 +280,22 @@ Dev tasks were created for each user story, worked on the architecture diagram, 
 > - 2.2 As a user, I want to be able to join a multiplayer lobby so I can play with my friends.
 > - 2.3 As a user, I want the game to generate code so I can invite my friends easily.
 > - 3.2 As a player, I expect to have the rules explained to me, so I know how to play
+
+- Other tasks: 
+> * Development tasks - tidy and finalize
+> * Needs cleaning up, then add to documentation -JOHN
+> * Finish class diagram - add methods, attributes -GIN
+> * Finish Architecture diagram - make sure it’s accurate - CONNER
+> * User Story update on github -JOHN
+> * Update user story 1 to reflect current plans for implementation
+> * User Story [1.1] *Only username
+> * Move User story [2.4] to [3.9]
+> * Mark completed user stories -ALL OF US
+> * CI setup (Confirm completion after pull request into repo)
+> * Finish Code Generation
+> * Ensure joining lobbies is bug free.
+> * Sample Test Case - COLTON
+> * Testing document planning - TALK
+> * Meeting minutes update
+> * Finish Game Code 
+
