@@ -384,3 +384,38 @@ Test
 * Acceptance Test
 * Usability Test (Sprint 4)
 * *Extra* System Test
+
+## 03/19
+* Reassess roles  - gin is going to support Conner and Colton so we can get the stuff done faster, and then we will all write tests. 
+* Need to hand in seminar meeting notes. 
+
+## 03/22
+Client side messages that need to be implemented:
+
+Start turn:
+
+Display whos turn it is
+Display the new pot amount
+Check if its your turn,
+If it is:
+> Let them Choose a card and a bet (Each bet needs to be more or equal to the current highest bet, cannot be <=0)
+> Edit the game object and send it back
+If it's not: wait on (current player name)...
+> Make sure they cant click on other stuff
+
+Round over:
+* Contains a winning player, card, and pot
+* If you are the winner update your pot
+
+* Display the winner, the winning card, and the amount they won.
+
+Game player left:
+
+* Contains a new list of players, a dealer, and the active player
+* Update all three of those
+
+TODO:
+Add space on the game page to display:
+	* The dealer
+	* The pot
+	* Whos turn it is
