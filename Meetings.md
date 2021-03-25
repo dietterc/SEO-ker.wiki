@@ -398,10 +398,10 @@ Display whos turn it is
 Display the new pot amount
 Check if its your turn,
 If it is:
-> Let them Choose a card and a bet (Each bet needs to be more or equal to the current highest bet, cannot be <=0)
-> Edit the game object and send it back
+* Let them Choose a card and a bet (Each bet needs to be more or equal to the current highest bet, cannot be <=0)
+* Edit the game object and send it back
 If it's not: wait on (current player name)...
-> Make sure they cant click on other stuff
+* Make sure they cant click on other stuff
 
 Round over:
 * Contains a winning player, card, and pot
