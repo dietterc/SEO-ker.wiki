@@ -299,3 +299,88 @@ Next Meeting is on 02/18
 > * Meeting minutes update
 > * Finish Game Code 
 
+## 03/03
+
+### SPRINT 3 PLANNING
+
+Agenda:
+* Game implementation discussion
+
+Gin will work on testing while we work on the game logic, then he will do UI for the game.
+Server Side
+* Google Analytics API
+* TODO:
+> * Create objects for cards, game, and gameinfo
+> * Update player object to add new variables and methods
+> * Handle messages to and from clients 
+Outbound messages (from the server):
+* ‘start-game’ 
+> * Contains a list of all players, the dealer, etc
+> * Sent to all players when the host starts a game and players are moved from a lobby to a game 
+* ‘start-turn’
+> * Contains a game info object
+> * Sent to all players within a game every turn
+* ‘round-over’
+> * Contains a list of all cards played, the player that won the round
+> * Sent to all players when a round is over (all players have had their turn)
+* ‘game-player-left’
+> * Contains a new list of players (minus the one that left)
+> * Sent to all players in a game when a player who was originally in the game leaves. 
+* ‘end-game’ 
+> * Contains a lobby object, should have the same code as the original game/lobby
+> * Sent once a game is over, should send the client back into the given lobby
+
+Inbound messages (to the server):
+* ‘disconnect’
+> * Default socket.io message for disconnecting 
+> * Edit it to handle removing the player from the game they were in. 
+> * Send ‘game-player-left’ message to everyone who was affected
+* ‘turn-played’
+> * Contains an edited game info object 
+> * Sent from the player who just made their turn
+> * Should have a check to make sure it is from the correct player 
+> * Update the corresponding game object accordingly (active cards/current player etc.) 
+> * If there are more players who have turns then set the active player to the next one in the list, and send the game object back to each player within the game 
+> * If everyone has had a turn then end the round and send the ‘round-over’ message with the correct info.
+* ‘start-game’ 
+> * Contains a lobby object 
+> * Sent from the lobby host when they want to start their game
+> * Should create a game object that contains all the players that were in the lobby 
+> * Do other game initialization stuff here
+
+	
+
+Client side implementation 
+State machine with 2 states, your turn / not your turn
+Handling messages 
+* On x turn, display x turn, 
+* Display current pot
+* Activate gui elements appropriately
+> * Bet amount - text box
+>> * Test if valid amount
+>> * Send back to server
+> * Card select
+>> * Send back to server
+> * End turn? Maybe linked to bet amount
+>> * Send back to server
+Cards
+* Display cards currently in hand
+* Add a new card each round. (all new cards?)
+
+Login/ Guest feature
+* Choose guest for temporary name, 
+* Choose login for saved stats
+> * Needs to connect to database 
+* Profile pictures?
+* Register a new account
+
+Gin (from now on, Gin is a developer task) :D
+* Setup Mocha testing
+* Update meeting minutes in wiki
+
+Test
+* Unit Test
+* Integration Test (Sprint 4)
+* Acceptance Test
+* Usability Test (Sprint 4)
+* *Extra* System Test
