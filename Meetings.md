@@ -1,4 +1,4 @@
-# COMP 4050 Meeting Minutes
+# COMP 4350 Meeting Minutes
 ## 01/22
 Members 
 - John Manning
