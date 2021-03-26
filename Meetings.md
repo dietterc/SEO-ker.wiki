@@ -417,6 +417,7 @@ Game player left:
 
 TODO:
 Add space on the game page to display:
+
 	* The dealer
 	* The pot
 	* Whos turn it is
