@@ -29,3 +29,6 @@ The technologies used can be found [here](https://github.com/dietterc/SEO-ker/wi
 4. Integrate with Google search API
 > SEO-ker will integrate the Google search API to ensure accuracy of search frequencies in the game.
 
+5. Integrate cards into mongoDB Atas Database.
+> The cards are going to be stored in a external db
+
