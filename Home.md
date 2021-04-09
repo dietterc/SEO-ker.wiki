@@ -18,7 +18,7 @@ The technologies used can be found [here](https://github.com/dietterc/SEO-ker/wi
 ## Core Features
 
 1. User Profiles
-> Profiles in SEO-ker stores statistics and information about the user.
+> Users can select a username, that will be displayed in their game. They will also be assigned a profile picture to make identification easier.
 
 2. Host and join private multiplayer lobbies via 6 digit code/invite link
 > A game lobby will be hosted by a user and multiple players can be invited to join the lobby. Each lobby will be limited to 8-10 players including the host.
