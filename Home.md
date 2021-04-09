@@ -26,8 +26,8 @@ The technologies used can be found [here](https://github.com/dietterc/SEO-ker/wi
 3. Playing the game
 > The game will follow the [rules](https://github.com/dietterc/SEO-ker/wiki/Rules) accurately with a user-friendly interface.
 
-4. Integrate with Google search API
-> SEO-ker will integrate the Google search API to ensure accuracy of search frequencies in the game.
+4. Cards in the game represent actual data from web searches
+> We will ensure that the cards are interesting and fun, and also that the data represented is accurate. 
 
 5. Integrate cards into mongoDB Atlas Database.
 > The cards are going to be stored in a external db
