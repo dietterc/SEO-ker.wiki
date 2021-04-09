@@ -421,3 +421,34 @@ Add space on the game page to display:
 	* The dealer
 	* The pot
 	* Whos turn it is
+
+## 04/04
+### Agenda:
+
+- Discuss on Sprint 4
+
+### Plans For Sprint 4:
+
+- Debug the game
+- Use a good set of Cards with relevant search frequencies
+- Add some additional features (Such as pictures next to players and being able to change username)
+- Acceptance test within GitHub Actions CI using Selenium
+
+## 04/05
+
+- Discussed on ways to add in better cards
+
+### Peer Programming:
+- Focused on debugging the game
+
+### Issues fixed:
+- Choosing cards can be switched correctly
+- Added a tied feature
+- Added good cards with accurate search frequencies from 2020
+
+## 04/07
+### Peer Programming:
+- Added pictures next to names
+- Set amount of chips everyone starts with
+- Discussed on ways to integrate Selenium into GitHub Actions
+
