@@ -422,33 +422,46 @@ Add space on the game page to display:
 	* The pot
 	* Whos turn it is
 
-## 04/04
+## 04/05
 ### Agenda:
 
 - Discuss on Sprint 4
+- Discuss on ways to add in better cards
 
 ### Plans For Sprint 4:
 
-- Debug the game
-- Use a good set of Cards with relevant search frequencies
+- Debug the current game
+- Clean up any unused code/components/classes etc
+- Get better SEO data for the cards, add pictures if there is time
 - Add some additional features (Such as pictures next to players and being able to change username)
+- Quick “How to Play” page, nothing fancy
 - Acceptance test within GitHub Actions CI using Selenium
-
-## 04/05
-
-- Discussed on ways to add in better cards
 
 ### Peer Programming:
 - Focused on debugging the game
 
 ### Issues fixed:
 - Choosing cards can be switched correctly
-- Added a tied feature
 - Added good cards with accurate search frequencies from 2020
 
 ## 04/07
-### Peer Programming:
-- Added pictures next to names
-- Set amount of chips everyone starts with
-- Discussed on ways to integrate Selenium into GitHub Actions
 
+### Peer Programming:
+- Added coloured poker chips denoting each player
+- Set amount of chips everyone starts with
+- Integrated Selenium into GitHub Actions
+
+## 04/08
+- Discuss features added/plan for project presentation 
+> - Implemented ability for players to tie
+> - Rules page
+> - Change username
+> - Can see what cards everyone played at the end of the game
+> - Can see everyone’s current bet
+
+### Peer Programming:
+> - Game breaks when dealer leaves on their turn
+> - Chips won message was inaccurate on ties
+> - Various styling elements
+- Open/closed various GitHub Issues
+- Play Testing
