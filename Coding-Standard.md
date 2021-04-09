@@ -26,3 +26,5 @@ Opening brace is on same line, closing braces are on a line of their own.
 Complex React syntax can be modified from this standard for readability, at our discretion. 
 
 
+## Organizational Structure
+Files should be organized according to the Next.js framework specifications. This means that any pages go in /pages, server side code goes in /server, React components go in /components, utility files go in /util, images resources go in /public, tests go in /tests and styling goes in /styles.
