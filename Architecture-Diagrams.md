@@ -1,7 +1,6 @@
 # Architecture Diagrams
 This is a collection of the architecture diagrams created for SEO-ker. 
 
-# Sprint 2 Diagrams:
 ## Architecture 
 
 ![An Architecture Diagram for SEO-ker](https://github.com/dietterc/SEO-ker/blob/main/images/architecture.png)
