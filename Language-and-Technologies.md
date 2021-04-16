@@ -15,7 +15,7 @@ We are be using MongoDB as a database for our project. We chose this because we 
 This is the model we will be using to maintain our GitHub repository. 
 
 ## Heroku 
-[heroku(https://www.heroku.com/)
+[heroku](https://www.heroku.com/)
 We are going to use heroku to host the application. It is free for students, and is simple to use.
 
 ## Chai
